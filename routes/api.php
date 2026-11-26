@@ -15,7 +15,7 @@ Route::middleware('auth:sanctum')->group(function () {
         'data' => Category::query()->orderBy('id')->get(['id', 'name']),
     ]));
 
-    // Endpoints en español según el enunciado del TIF.
+    // Endpoints para la gestión de incidencias y comentarios.
     Route::get('/incidencias', [IncidentController::class, 'index']);
     Route::post('/incidencias', [IncidentController::class, 'store']);
     Route::get('/incidencias/{id}', [IncidentController::class, 'show']);
